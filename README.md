@@ -4,12 +4,12 @@
 
 #### `Full Stack Software Engineer` · `AI Integration` · `SEO & DevOps`
 
-Building scalable, secure and high-performance web applications —
+Building scalable, secure, and high-performance web applications —
 turning business requirements into reliable digital products.
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulla-mia-3a313b15a/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulla-mia/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pinkuislam71@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pinkuislam)
 
@@ -22,7 +22,7 @@ turning business requirements into reliable digital products.
 
 <br>
 
-## `whoami`
+## `whoami.`
 
 ```php
 <?php
@@ -43,9 +43,9 @@ class AbdullahMia
 }
 ```
 
-I am a Full Stack Web Developer with 6+ years of professional experience designing, building and maintaining scalable, secure and high-performance web applications. I have delivered 60+ live projects for clients in Bangladesh and Australia across e-commerce, healthcare, education, news media, government, professional services and enterprise ERP.
+I am a Full Stack Web Developer with 6+ years of professional experience designing, building, and maintaining scalable, secure, and high-performance web applications. I have delivered 60+ live projects for clients in Bangladesh and Australia across e-commerce, healthcare, education, news media, government, professional services and enterprise ERP.
 
-My core expertise is PHP, Laravel, RESTful API design, database optimisation and modern JavaScript frameworks. I also build AI-powered features and automation agents using LLM APIs, and bring practical technical SEO and DevOps experience to production launches.
+My core expertise is PHP, Laravel, RESTful API design, database optimisation, and modern JavaScript frameworks. I also build AI-powered features and automation agents using LLM APIs, and bring practical technical SEO and DevOps experience to production launches.
 
 I enjoy owning projects end to end — from requirements analysis and planning to development, deployment and client support — with a focus on clean, secure and maintainable code.
 
@@ -406,7 +406,7 @@ Open to full-time, remote and relocation opportunities.
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pinkuislam71@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdullah_Mia-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulla-mia-3a313b15a/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdullah_Mia-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulla-mia/)
 
 <img src="https://komarev.com/ghpvc/?username=pinkuislam&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
 
