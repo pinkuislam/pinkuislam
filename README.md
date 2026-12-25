@@ -9,7 +9,7 @@ turning business requirements into reliable digital products.
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulla-mia/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-mia/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pinkuislam71@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pinkuislam)
 
@@ -406,7 +406,7 @@ Open to full-time, remote and relocation opportunities.
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pinkuislam71@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdullah_Mia-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulla-mia/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdullah_Mia-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-mia/)
 
 <img src="https://komarev.com/ghpvc/?username=pinkuislam&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
 
